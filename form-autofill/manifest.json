@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Form Autofill",
+  "version": "1.0.0",
+  "description": "Save a profile once and fill matching form fields on any page.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": { "default_popup": "popup.html" }
+}
